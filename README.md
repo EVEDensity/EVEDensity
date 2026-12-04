@@ -1,4 +1,4 @@
-![Uploading Gemini_Generated_Image_5sdbgx5sdbgx5sdb.jpg…]()
+
 <h2>
   <a href="./README.zh-CN.md">
     <img align="right" src="https://img.shields.io/badge/English-简体中文-4ECDC4?style=flat-square" alt="切换到简体中文">
