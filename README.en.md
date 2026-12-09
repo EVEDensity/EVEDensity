@@ -24,6 +24,7 @@ I'm actively seeking internships across exciting tech fields.
 <a href="https://x.com/Densitylucky"><img src="https://img.shields.io/badge/@Densitylucky-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 <a href="https://space.bilibili.com/511755561"><img src="https://img.shields.io/badge/Bilibili-511755561-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"></a>
 <a href="https://www.xiaohongshu.com/user/profile/61279004000000000100465d"><img src="https://img.shields.io/badge/Xiaohongshu-Follow%20Me-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white" alt="Xiaohongshu"></a>
+<a href="https://v.douyin.com/0SDuBTIJcyo/"><img src="https://img.shields.io/badge/%E6%8A%96%E9%9F%B3-Douyin-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="Douyin"></a>
 
 <img src="assets/divider-video.svg" width="100%" alt="">
 
