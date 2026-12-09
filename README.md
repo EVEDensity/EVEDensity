@@ -20,6 +20,7 @@
 <a href="https://github.com/EVEDensity?tab=repositories"><img src="https://img.shields.io/github/stars/EVEDensity?style=for-the-badge&logo=github&label=total%20stars&color=C44732" alt="total stars"></a>
 <a href="#density-video"><img src="https://img.shields.io/badge/Projects-2-E2B15A?style=for-the-badge&logo=github&logoColor=white" alt="2 projects"></a>
 <a href="https://github.com/EVEDensity?tab=followers"><img src="https://img.shields.io/github/followers/EVEDensity?style=for-the-badge&logo=github&label=followers&color=9C341F" alt="followers"></a>
+<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FEVEDensity&label=%E8%AE%BF%E5%AE%A2&labelColor=%23555555&countColor=%23C44732&style=for-the-badge" alt="访客">
 <a href="https://github.com/EVEDensity"><img src="https://img.shields.io/badge/GitHub-EVEDensity-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://x.com/Densitylucky"><img src="https://img.shields.io/badge/@Densitylucky-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 <a href="https://space.bilibili.com/511755561"><img src="https://img.shields.io/badge/Bilibili-511755561-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"></a>
