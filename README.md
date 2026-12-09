@@ -1,73 +1,40 @@
-<p align="right"><a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/English-简体中文-C44732?style=flat-square" alt="切换到简体中文"></a></p>
 <a href="https://github.com/EVEDensity"><img src="assets/header.svg" width="100%" alt="Density · 世界由我们打造。We Build the World."></a>
-<b>AI 魔法师。把智能体、游戏和开发工具做成打开就能用的开源项目。</b><br>
-<b>AI wizard. I turn agents, games, and developer tools into open-source projects you can open and use.</b>
+
+<p align="right"><a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/English-简体中文-C44732?style=flat-square" alt="切换到简体中文"></a></p>
+
+<b>做发布片，也做能翻的影像档案。</b> 照片、分镜和提示词，都能变成能看的片子。<br>
+<b>Launch films, and an archive you can browse.</b> Photos, storyboards, and prompts become something you can watch.
 
 <a href="https://github.com/EVEDensity?tab=repositories"><img src="https://img.shields.io/github/stars/EVEDensity?style=for-the-badge&logo=github&label=total%20stars&color=C44732" alt="total stars"></a>
-<a href="#agenthub"><img src="https://img.shields.io/badge/Projects-5-E2B15A?style=for-the-badge&logo=github&logoColor=white" alt="5 projects"></a>
+<a href="#density-video"><img src="https://img.shields.io/badge/Projects-2-E2B15A?style=for-the-badge&logo=github&logoColor=white" alt="2 projects"></a>
 <a href="https://github.com/EVEDensity?tab=followers"><img src="https://img.shields.io/github/followers/EVEDensity?style=for-the-badge&logo=github&label=followers&color=9C341F" alt="followers"></a>
 <a href="https://x.com/Densitylucky"><img src="https://img.shields.io/badge/@Densitylucky-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 
 <p align="center">2005.7.21 · 中国 / 远程 · 正在找实习<br>July 21, 2005 · China / Remote · Open to internships</p>
 
-<img src="assets/divider-agenthub.svg" width="100%" alt="">
+<img src="assets/divider-video.svg" width="100%" alt="">
 
-## AgentHub
+## Density-video
 
-<a href="https://github.com/EVEDensity/AgentHub"><img src="assets/card-agenthub.svg" width="100%" alt="AgentHub：多智能体的编排、会话治理与审计。"></a>
+<a href="https://github.com/EVEDensity/Density-video"><img src="assets/card-video.svg" width="100%" alt="Density-video：把照片和短片剪成五幕发布片，或编排 Bauhaus 3D 动效。"></a>
 
-<b>多智能体平台：把编排、会话治理和审计放在一起。</b> Go、Python、Rust 服务，Next.js 管理台，在 PR 评论里点名就能触发 AI 代码审查。<br>
-<b>A multi-agent platform for orchestration, session governance, and audit.</b> Go, Python, and Rust services, a Next.js admin, and AI review you can trigger from a PR comment.
+<b>Agent Skill 和命令行。</b> 选一个案例，在本地看带配乐的预览，再把照片和短片剪成 Blockbuster 影片，或编排一支 Bauhaus 3D 动效。<br>
+<b>An agent skill and CLI.</b> Pick a case, preview it with its soundtrack, then cut photos and clips into a Blockbuster film or direct a Bauhaus 3D reel.
 
-<a href="https://github.com/EVEDensity/AgentHub"><img src="https://img.shields.io/github/stars/EVEDensity/AgentHub?style=for-the-badge&logo=github&label=AgentHub&color=C9842A" alt="AgentHub on GitHub"></a>
+<a href="https://github.com/EVEDensity/Density-video/blob/main/styleboard/README.md"><img src="https://img.shields.io/badge/▶_Cases-浏览案例-E2B15A?style=for-the-badge" alt="浏览案例"></a>
+<a href="https://github.com/EVEDensity/Density-video"><img src="https://img.shields.io/github/stars/EVEDensity/Density-video?style=for-the-badge&logo=github&label=Density-video&color=E2B15A" alt="Density-video on GitHub"></a>
 
-<img src="assets/divider-mineworld.svg" width="100%" alt="">
+<img src="assets/divider-list.svg" width="100%" alt="">
 
-## MineWorld
+## Density-List
 
-<a href="https://github.com/EVEDensity/MineWorld"><img src="assets/card-mineworld.svg" width="100%" alt="MineWorld：用 Three.js 搭的 3D 像素方块世界。"></a>
+<a href="https://github.com/EVEDensity/Density-List"><img src="assets/card-list.svg" width="100%" alt="Density-List：3D 磁带档案，插入磁带看片、读原始提示词、按时间码跳转。"></a>
 
-<b>一个能走进去的 3D 像素世界。</b> 原生 HTML、CSS 和 ES Module，不用构建。键鼠和触控都能逛。<br>
-<b>A 3D pixel world you can walk into.</b> Plain HTML, CSS, and ES modules, with no build step. Keyboard and touch both work.
+<b>3D 磁带档案。</b> 插入一盒已发布的磁带，看 AI 生成的片子、读原始提示词、按时间码跳转，也可以打开配套的互动场景。<br>
+<b>A 3D tape archive.</b> Insert a published tape to watch the film, read the original prompt, jump to a timecode, or open the companion scene.
 
-<a href="https://evedensity.github.io/MineWorld/"><img src="https://img.shields.io/badge/▶_Play-进入世界-6E9A45?style=for-the-badge" alt="进入世界"></a>
-<a href="https://github.com/EVEDensity/MineWorld"><img src="https://img.shields.io/github/stars/EVEDensity/MineWorld?style=for-the-badge&logo=github&label=MineWorld&color=6E9A45" alt="MineWorld on GitHub"></a>
-
-<img src="assets/divider-canary.svg" width="100%" alt="">
-
-## Canary
-
-<a href="https://github.com/EVEDensity/Canary"><img src="assets/card-canary.svg" width="100%" alt="Canary：架构可视化、CI 检查、覆盖率分析与修复验证。"></a>
-
-<b>项目验证工作台。</b> 看架构、查 CI、读覆盖率，再把修复和证据放在一起核对。<br>
-<b>A project verification bench.</b> Architecture maps, CI checks, coverage, and the evidence behind a fix.
-
-<a href="https://evedensity.github.io/Canary/"><img src="https://img.shields.io/badge/▶_Open-打开工作台-D4A017?style=for-the-badge" alt="打开工作台"></a>
-<a href="https://github.com/EVEDensity/Canary"><img src="https://img.shields.io/github/stars/EVEDensity/Canary?style=for-the-badge&logo=github&label=Canary&color=D4A017" alt="Canary on GitHub"></a>
-
-<img src="assets/divider-glass.svg" width="100%" alt="">
-
-## Liquid Glass
-
-<a href="https://github.com/EVEDensity/Liquid-Glass-Skill"><img src="assets/card-glass.svg" width="100%" alt="Liquid Glass：液态玻璃编辑器，也是给 Codex 用的技能。"></a>
-
-<b>液态玻璃编辑器，也是给 Codex 用的技能。</b> 调折射控件，复制给 AI，再嵌进已经在跑的网页。<br>
-<b>A liquid-glass editor and a Codex skill.</b> Design refractive controls, hand them to an AI, and drop them into an existing app.
-
-<a href="https://evedensity.github.io/Liquid-Glass-Skill/"><img src="https://img.shields.io/badge/▶_Open-打开编辑器-C46A45?style=for-the-badge" alt="打开编辑器"></a>
-<a href="https://github.com/EVEDensity/Liquid-Glass-Skill"><img src="https://img.shields.io/github/stars/EVEDensity/Liquid-Glass-Skill?style=for-the-badge&logo=github&label=Liquid%20Glass&color=C46A45" alt="Liquid Glass on GitHub"></a>
-
-<img src="assets/divider-wheel.svg" width="100%" alt="">
-
-## Wheel MCP
-
-<a href="https://github.com/EVEDensity/Wheel-Mcp"><img src="assets/card-wheel.svg" width="100%" alt="Wheel MCP：连接 Codex、Cursor，运行 Godot 游戏并验收修改。"></a>
-
-<b>给 Godot 的 MCP。</b> 接上 Codex、Cursor 这类助手，跑游戏、看场景和运行时，改 GDScript，再用断言、日志和截图验收。<br>
-<b>A Godot MCP server.</b> Connect Codex or Cursor, run the game, inspect scenes and runtime, edit GDScript, and check the change with assertions, logs, and screenshots.
-
-<a href="https://evedensity.github.io/Wheel-Mcp/"><img src="https://img.shields.io/badge/▶_Open-打开页面-8C4A32?style=for-the-badge" alt="打开页面"></a>
-<a href="https://github.com/EVEDensity/Wheel-Mcp"><img src="https://img.shields.io/github/stars/EVEDensity/Wheel-Mcp?style=for-the-badge&logo=github&label=Wheel%20MCP&color=8C4A32" alt="Wheel MCP on GitHub"></a>
+<a href="https://evedensity.github.io/Density-List/"><img src="https://img.shields.io/badge/▶_Open-打开档案-C46A45?style=for-the-badge" alt="打开档案"></a>
+<a href="https://github.com/EVEDensity/Density-List"><img src="https://img.shields.io/github/stars/EVEDensity/Density-List?style=for-the-badge&logo=github&label=Density-List&color=C46A45" alt="Density-List on GitHub"></a>
 
 <img src="assets/divider-end.svg" width="100%" alt="">
 
