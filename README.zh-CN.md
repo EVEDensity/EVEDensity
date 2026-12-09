@@ -2,15 +2,43 @@
 
 <p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/简体中文-English-C44732?style=flat-square" alt="Switch to English"></a></p>
 
-<b>做发布片，也做能翻的影像档案。</b> 照片、分镜和提示词，都能变成能看的片子。<br>
-<b>Launch films, and an archive you can browse.</b> Photos, storyboards, and prompts become something you can watch.
+你好，我是 Density，一名 AI 魔法师。👋
+
+正在积极寻找各类有发展前景的技术方向的实习机会。
+
+🌱 出生日期：2005 年 7 月 21 日 · 📍 中国 / 远程办公
+
+- 我喜欢利用业余时间开发富有创意的开源项目，欢迎通过邮件联系我，一起合作。
+- 我主要研究 AI 全栈工程、AI 智能体、语音合成（TTS）等相关方向。
+- 我平常喜欢创作一些 AI 小工具，探索想法、尝试新的可能，并用于研究。
+- 我会在下面的平台分享项目和实验，欢迎点赞、关注，也欢迎来交流！
+
+Hi, I'm Density, an AI Wizard. 👋
+
+I'm actively seeking internships across exciting tech fields.
+
+🌱 Born: July 21, 2005 · 📍 China / Remote
+
+- I enjoy building creative open-source projects in my spare time. Feel free to reach out via email to collaborate.
+- My main areas of research include AI full-stack engineering, AI agents, and text-to-speech (TTS).
+- I like creating small AI tools to explore ideas, experiment with new possibilities, and support my research.
+- I share my projects and experiments on the platforms below. Feel free to follow, leave a like, or say hello!
+
+> “学习贯穿一生，其境无涯，其乐无穷。”
+
+> "Learning accompanies the whole of life; its bounds are unreachable, and its joys boundless."
+
+> “21 世纪的文盲，不是那些不会读写的人，而是那些不会学习、不会摒弃旧知、不会重新学习的人。”
+
+> "The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn."
 
 <a href="https://github.com/EVEDensity?tab=repositories"><img src="https://img.shields.io/github/stars/EVEDensity?style=for-the-badge&logo=github&label=total%20stars&color=C44732" alt="total stars"></a>
 <a href="#density-video"><img src="https://img.shields.io/badge/Projects-2-E2B15A?style=for-the-badge&logo=github&logoColor=white" alt="2 projects"></a>
 <a href="https://github.com/EVEDensity?tab=followers"><img src="https://img.shields.io/github/followers/EVEDensity?style=for-the-badge&logo=github&label=followers&color=9C341F" alt="followers"></a>
+<a href="https://github.com/EVEDensity"><img src="https://img.shields.io/badge/GitHub-EVEDensity-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://x.com/Densitylucky"><img src="https://img.shields.io/badge/@Densitylucky-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-
-<p align="center">2005.7.21 · 中国 / 远程 · 正在找实习<br>July 21, 2005 · China / Remote · Open to internships</p>
+<a href="https://space.bilibili.com/511755561"><img src="https://img.shields.io/badge/Bilibili-511755561-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"></a>
+<a href="https://www.xiaohongshu.com/user/profile/61279004000000000100465d"><img src="https://img.shields.io/badge/Xiaohongshu-Follow%20Me-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white" alt="Xiaohongshu"></a>
 
 <img src="assets/divider-video.svg" width="100%" alt="">
 
@@ -39,14 +67,6 @@
 <img src="assets/divider-end.svg" width="100%" alt="">
 
 <a href="https://x.com/Densitylucky"><img src="assets/footer.svg" width="100%" alt="如果这些项目帮到了你，一颗 star 就是最大的鼓励。If any of these help you, a star means a lot."></a>
-
-<p align="center">
-<a href="https://github.com/EVEDensity"><img src="https://img.shields.io/badge/GitHub-EVEDensity-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://x.com/Densitylucky"><img src="https://img.shields.io/badge/X-Densitylucky-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
-<a href="https://space.bilibili.com/511755561"><img src="https://img.shields.io/badge/Bilibili-511755561-00A1D6?style=flat&logo=bilibili&logoColor=white" alt="Bilibili"></a>
-<a href="https://blog.csdn.net/density666"><img src="https://img.shields.io/badge/CSDN-density666-FC5531?style=flat&logo=csdn&logoColor=white" alt="CSDN"></a>
-<a href="https://www.xiaohongshu.com/user/profile/61279004000000000100465d"><img src="https://img.shields.io/badge/Xiaohongshu-Follow%20Me-FF2442?style=flat&logo=xiaohongshu&logoColor=white" alt="Xiaohongshu"></a>
-</p>
 
 <p align="center">
   <picture>
